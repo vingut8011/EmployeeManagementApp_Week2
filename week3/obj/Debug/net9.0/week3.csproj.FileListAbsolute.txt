@@ -1,0 +1,15 @@
+C:\Users\iaasi\OneDrive\Documents\EmployeeManagementApp\Week2\week3\obj\Debug\net9.0\week3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\iaasi\OneDrive\Documents\EmployeeManagementApp\Week2\week3\obj\Debug\net9.0\week3.AssemblyInfoInputs.cache
+C:\Users\iaasi\OneDrive\Documents\EmployeeManagementApp\Week2\week3\obj\Debug\net9.0\week3.AssemblyInfo.cs
+C:\Users\iaasi\OneDrive\Documents\EmployeeManagementApp\Week2\week3\obj\Debug\net9.0\week3.csproj.CoreCompileInputs.cache
+C:\Users\iaasi\OneDrive\Documents\EmployeeManagementApp\Week2\week3\obj\Debug\net9.0\week3.sourcelink.json
+C:\Users\iaasi\OneDrive\Documents\EmployeeManagementApp\Week2\week3\bin\Debug\net9.0\week3.exe
+C:\Users\iaasi\OneDrive\Documents\EmployeeManagementApp\Week2\week3\bin\Debug\net9.0\week3.deps.json
+C:\Users\iaasi\OneDrive\Documents\EmployeeManagementApp\Week2\week3\bin\Debug\net9.0\week3.runtimeconfig.json
+C:\Users\iaasi\OneDrive\Documents\EmployeeManagementApp\Week2\week3\bin\Debug\net9.0\week3.dll
+C:\Users\iaasi\OneDrive\Documents\EmployeeManagementApp\Week2\week3\bin\Debug\net9.0\week3.pdb
+C:\Users\iaasi\OneDrive\Documents\EmployeeManagementApp\Week2\week3\obj\Debug\net9.0\week3.dll
+C:\Users\iaasi\OneDrive\Documents\EmployeeManagementApp\Week2\week3\obj\Debug\net9.0\refint\week3.dll
+C:\Users\iaasi\OneDrive\Documents\EmployeeManagementApp\Week2\week3\obj\Debug\net9.0\week3.pdb
+C:\Users\iaasi\OneDrive\Documents\EmployeeManagementApp\Week2\week3\obj\Debug\net9.0\week3.genruntimeconfig.cache
+C:\Users\iaasi\OneDrive\Documents\EmployeeManagementApp\Week2\week3\obj\Debug\net9.0\ref\week3.dll
